@@ -5,7 +5,7 @@ The code provided is designed to run 3.3v it will in its unedited state brick a 
 
 ## Content:
 
-* **SimpleAC** - Main page (this page)
+* **Home** - Main page (this page)
 * **Builds** - Guides on how to build the hardware and general information on how to hook up.
 
 * **Hardware** - Hardware cover page.
