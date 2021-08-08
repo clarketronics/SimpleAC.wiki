@@ -11,6 +11,6 @@
     * [Accessory](https://github.com/clarketronics/SimpleAC/wiki/Accessory:)
     * [Bike](https://github.com/clarketronics/SimpleAC/wiki/Bike:)
     * [Car](https://github.com/clarketronics/SimpleAC/wiki/Car:)    
-  * [Sleep]()https://github.com/clarketronics/SimpleAC/wiki/Sleep:
-* [Behind the curtain]()https://github.com/clarketronics/SimpleAC/wiki/Behind-the-curtain:
-* [Showcase]()https://github.com/clarketronics/SimpleAC/wiki/Showcase:
+  * [Sleep](https://github.com/clarketronics/SimpleAC/wiki/Sleep:)
+* [Behind the curtain](https://github.com/clarketronics/SimpleAC/wiki/Behind-the-curtain:)
+* [Showcase](https://github.com/clarketronics/SimpleAC/wiki/Showcase:)
