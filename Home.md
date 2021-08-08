@@ -14,7 +14,7 @@ The code provided is designed to run 3.3v it will in its unedited state brick a 
   * **NFC readers** - Information on connection and use of all supported reader types.
   * **Output** - Information on simpleAC outputs namely the RGB LED and Buzzer.
 * **Software** - Software cover page.
-  * **[Definitions](https://github.com/clarketronics/SimpleAC/wiki/Definitions:)** - Information on how to use the definitions block.
+  * **Definitions** - Information on how to use the definitions block.
   * **Modes** - Supported modes cover page.
     * **Accessory** - Default accessory mode and its settings.
     * **Bike** - Default bike mode and its settings.
