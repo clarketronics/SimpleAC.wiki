@@ -1,4 +1,3 @@
-# Definitions:
 In the `Config.h` file there are multiple definitions you can choose from to modify your simpleAC experience to fit your needs. Below is a exert of these and an explanation of what they do and why you may want them as well as any caveats that may come from using them.  
   
 Each line can be uncommented by removing the `//`, this will enable the setting.
