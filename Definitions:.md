@@ -22,36 +22,36 @@ This option will enable the simpleAC to print serial messages to a monitor on a 
 ```c++
 #define using_MP3
 ```
-This option will let the simpleAC know you have connected a [YX5300](https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=YX5300) mp3 module and would like to use it to play back media when starting up, authorised access and unauthorised access. See MP3 setup for more information.
+This option will let the simpleAC know you have connected a [YX5300](https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=YX5300) mp3 module and would like to use it to play back media when starting up, authorised access and unauthorised access. See [MP3 Player](https://github.com/clarketronics/SimpleAC/wiki/MP3-Players:) for more information.
 <br/>
 <br/>
 ```c++
 #define using_RC522
 ```
-Use this option when you have chosen to use a [RC522 ](https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=rc522) or RC522 mini NFC reader. See Readers page for more information
+Use this option when you have chosen to use a [RC522 ](https://www.ebay.co.uk/sch/i.html?_from=R40&_trksid=p2380057.m570.l1313&_nkw=rc522) or RC522 mini NFC reader. See [NFC Readers](https://github.com/clarketronics/SimpleAC/wiki/NFC-Readers:) page for more information
 <br/>
 <br/>
 ```c++
 #define using_PN532
 ```
-Use this option when you have chosen to use a [PN532](https://www.elechouse.com/elechouse/index.php?main_page=product_info&cPath=90_93&products_id=2276) NFC reader. See the Readers page for more information
+Use this option when you have chosen to use a [PN532](https://www.elechouse.com/elechouse/index.php?main_page=product_info&cPath=90_93&products_id=2276) NFC reader. See the [NFC Readers](https://github.com/clarketronics/SimpleAC/wiki/NFC-Readers:) page for more information
 <br/>
 <br/>
 ```c++
 #define using_LED
 ```
-This option will enable the onboard RGB led to provide feedback on what the device is doing. See Output page for more information.
+This option will enable the onboard RGB led to provide feedback on what the device is doing. See [Outputs](https://github.com/clarketronics/SimpleAC/wiki/Output:) page for more information.
 <br/>
 <br/>
 ```c++
 #define using_Buzzer
 ```
-This option will enable the onboard buzzer to provide feedback on what the device is doing. See Output page for more information.
+This option will enable the onboard buzzer to provide feedback on what the device is doing. See [Outputs](https://github.com/clarketronics/SimpleAC/wiki/Output:) page for more information.
 <br/>
 <br/>
 ```c++
 #define Sleep
 ```
-This line will enable sleep, the simpleAC will go to a low power state the current consumption depends on the current state when sleeping. See Sleep page for more information.    
+This line will enable sleep, the simpleAC will go to a low power state the current consumption depends on the current state when sleeping. See [Sleep](https://github.com/clarketronics/SimpleAC/wiki/Sleep:) page for more information.    
 **NOTE:** if used in conjunction with debug the simpleAC will have to be power cycled after awaking as windows can't handle the reconnection (may not be an issue on linux or mac).
 
