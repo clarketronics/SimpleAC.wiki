@@ -1,8 +1,8 @@
 There are two ways to interact with program for the simpleAC you can use wither visual studio code or the arduino IDE. Below we will go through the installation and setup of both.
 
 ## Development environment.
-* [VS Code](https://github.com/clarketronics/SimpleAC/wiki/Software:#VS_Code)
-* [Arduino IDE](https://github.com/clarketronics/SimpleAC/wiki/Software:#Arduino_IDE)
+* [VS Code](https://github.com/clarketronics/SimpleAC/wiki/Software:#vs-code-visual-studio-code)
+* [Arduino IDE](https://github.com/clarketronics/SimpleAC/wiki/Software:#arduino-ide)
 
 ## VS Code (Visual studio code)
 1. Download the VS Code installed from [here.](https://code.visualstudio.com/download)
